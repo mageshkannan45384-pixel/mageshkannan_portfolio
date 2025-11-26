@@ -1,0 +1,28 @@
+/* src/components/Sections/ExploreProducts.module.css */
+.section {
+    padding: 40px 0;
+}
+
+.productGrid {
+    padding: 0 80px;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr); /* 4 items per row */
+    gap: 30px;
+    margin-top: 40px;
+}
+
+/* If you need a centered button below the grid */
+.centeredButtonContainer {
+    text-align: center;
+    margin-top: 60px;
+}
+
+.centeredViewAll {
+    background-color: #DB4444; 
+    color: #fff;
+    border: none;
+    padding: 12px 48px;
+    border-radius: 4px;
+    font-size: 16px;
+    cursor: pointer;
+}

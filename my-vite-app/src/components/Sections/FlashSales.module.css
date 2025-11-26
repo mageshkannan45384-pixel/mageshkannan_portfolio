@@ -1,0 +1,20 @@
+/* src/components/Sections/FlashSales.module.css */
+.section {
+    padding: 40px 0;
+}
+
+.productCarousel {
+    padding: 0 80px;
+    display: flex;
+    overflow-x: scroll; /* Allows for horizontal scrolling */
+    gap: 30px;
+    /* Hide scrollbar for a cleaner look */
+    scrollbar-width: none; /* Firefox */
+    -ms-overflow-style: none;  /* IE and Edge */
+}
+
+.productCarousel::-webkit-scrollbar {
+    display: none; /* Chrome, Safari, Opera */
+}
+
+/* Arrow container for next/prev buttons would be styled here */

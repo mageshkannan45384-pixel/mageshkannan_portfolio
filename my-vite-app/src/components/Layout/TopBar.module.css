@@ -1,0 +1,33 @@
+/* src/components/Layout/TopBar.module.css */
+.topBar {
+    background-color: #000;
+    color: #fff;
+    padding: 10px 80px;
+    display: flex;
+    justify-content: flex-end; /* Push content to the right edge */
+    align-items: center;
+    font-size: 14px;
+}
+
+.announcement {
+    margin-right: auto;
+    padding-left: 25%;
+}
+
+.shopNow {
+    font-weight: bold;
+    text-decoration: underline;
+    cursor: pointer;
+}
+
+.languageSelector {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+.dropdownIcon {
+    font-size: 16px;
+}

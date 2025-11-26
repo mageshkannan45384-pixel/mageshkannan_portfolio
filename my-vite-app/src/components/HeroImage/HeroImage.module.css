@@ -1,0 +1,8 @@
+.heroImageContainer {
+    flex: 1;
+    background-color: #e0f2f7;
+    background-image: url('mobile-image.png');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}

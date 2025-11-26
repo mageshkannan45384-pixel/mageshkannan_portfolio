@@ -1,0 +1,43 @@
+/* src/components/Sections/CategoryBrowse.module.css */
+.section {
+    padding: 40px 0;
+}
+
+.categoryGrid {
+    padding: 0 80px;
+    display: grid;
+    grid-template-columns: repeat(6, 1fr); /* 6 columns */
+    gap: 30px;
+    margin-top: 40px;
+}
+
+.card {
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    padding: 25px 10px;
+    text-align: center;
+    transition: background-color 0.3s, color 0.3s;
+}
+
+.card:hover {
+    background-color: #DB4444; /* Red hover background */
+    color: #fff;
+    border-color: #DB4444;
+}
+
+.icon {
+    font-size: 40px;
+    margin-bottom: 10px;
+    /* Hover state for the icon color is inherited from .card:hover */
+}
+
+.name {
+    font-size: 16px;
+    font-weight: 500;
+}
+
+.sectionDivider {
+    border: none;
+    border-top: 1px solid #ddd;
+    margin: 80px 0;
+}

@@ -1,0 +1,79 @@
+/* src/components/Sections/NewArrival.module.css */
+.section {
+    padding: 40px 0;
+}
+
+.gridContainer {
+    padding: 0 80px;
+    display: grid;
+    grid-template-columns: 1fr 1fr; /* Two main columns */
+    gap: 30px;
+    margin-top: 40px;
+    height: 600px; /* Define a fixed height for the grid */
+}
+
+/* --- LEFT SIDE: PS5 CARD --- */
+.ps5Card {
+    background-color: #000;
+    color: #fff;
+    border-radius: 4px;
+    grid-column: 1 / 2; /* First column */
+    background-image: url('images/ps5_console.png'); /* Replace with actual image path */
+    background-size: cover;
+    background-position: center;
+    position: relative;
+}
+
+/* --- RIGHT SIDE: 2x2 GRID --- */
+.rightGrid {
+    grid-column: 2 / 3; /* Second column */
+    display: grid;
+    grid-template-columns: 1fr 1fr; /* 2x2 inner grid */
+    grid-template-rows: 1fr 1fr;
+    gap: 30px;
+}
+
+/* Reusable Promo Card Styling */
+.promoCard {
+    background-color: #000;
+    color: #fff;
+    border-radius: 4px;
+    background-size: cover;
+    background-position: center;
+    position: relative;
+    overflow: hidden;
+}
+
+/* Specific inner grid placement */
+.promoTop {
+    grid-column: 1 / 3; /* Spans both columns */
+}
+/* .promoBottomLeft and .promoBottomRight are 1x1 cells */
+
+
+/* --- TEXT OVERLAY STYLING (Used by PS5 and Promo Cards) --- */
+.textOverlay {
+    position: absolute;
+    bottom: 20px;
+    left: 20px;
+    max-width: 80%;
+}
+
+.cardTitle {
+    font-size: 24px;
+    font-weight: 600;
+    margin-bottom: 8px;
+}
+
+.cardSubtitle {
+    font-size: 14px;
+    color: #a0a0a0;
+    margin-bottom: 12px;
+}
+
+.shopNowLink {
+    color: #fff;
+    border-bottom: 1px solid #fff;
+    padding-bottom: 4px;
+    font-weight: 500;
+}

@@ -1,0 +1,162 @@
+/* src/components/Sections/HeroSection.module.css */
+
+.heroSectionContainer {
+    padding: 0 80px;
+    display: flex;
+    position: relative;
+    gap: 30px;
+    margin-bottom: 40px;
+}
+
+/* --- SIDEBAR STYLING (Unchanged) --- */
+.sidebar {
+    width: 250px;
+    padding-top: 20px;
+}
+
+.sidebar ul {
+    list-style: none;
+    padding: 0;
+}
+
+.sidebar ul li {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 8px 0;
+    font-size: 16px;
+    cursor: pointer;
+    color: #000;
+}
+
+.sidebar ul li:hover {
+    font-weight: 500;
+}
+
+.divider {
+    width: 1px;
+    background-color: #ddd;
+    height: 100%;
+}
+
+/* --- HERO BANNER STYLING (MODIFIED) --- */
+.heroBanner {
+    flex-grow: 1;
+    height: 350px; 
+    background-color: #000; 
+    border-radius: 4px;
+    color: #fff;
+    
+    /* MODIFICATION: Removed static background-image for dynamic <img> tag */
+    /* background-image: url('images/banner_bg.jpg'); */ 
+    /* background-size: contain; */
+    /* background-repeat: no-repeat; */
+    /* background-position: right center; */
+
+    padding: 40px 60px;
+    position: relative; /* CRITICAL: Allows absolute positioning of image and dots */
+    overflow: hidden; 
+}
+
+.bannerContent {
+    max-width: 400px;
+    z-index: 10; /* Ensure text is above the image */
+    position: relative;
+}
+
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    font-size: 16px;
+    font-weight: 500;
+}
+
+.brandIcon {
+    width: 24px;
+    height: 24px;
+}
+
+.bannerTitle {
+    font-size: 48px;
+    font-weight: 600;
+    line-height: 1.2;
+    margin: 20px 0;
+}
+
+.shopNowLink {
+    color: #fff;
+    border-bottom: 1px solid #fff;
+    padding-bottom: 5px;
+    font-weight: 500;
+    display: inline-flex; /* ADDED: To align the arrow icon */
+    align-items: center;
+    gap: 8px;
+}
+
+/* --- iPHONE IMAGE STYLING (NEW) --- */
+.iphoneImageWrapper {
+    position: absolute;
+    top: 0;
+    right: 2%;
+    height: 100%;
+    width: 60%;
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    z-index: 5;
+}
+
+.iphoneImage {
+    height: 85%; 
+    object-fit: contain; 
+    transform: translateX(10%); /* Adjust as needed for alignment */
+}
+
+/* --- CAROUSEL DOTS STYLING (NEW) --- */
+.carouselIndicators {
+    position: absolute;
+    bottom: 6%;
+    left: 45%; 
+    display: flex;
+    gap: 10px;
+    z-index: 15;
+}
+
+.dot {
+    width: 10px;
+    height: 10px;
+    background-color: #909090; 
+    border-radius: 50%;
+    cursor: pointer;
+    transition: background-color 0.3s, transform 0.3s;
+    border: 1px solid #909090;
+}
+
+.activeDot {
+    background-color: #DB4444; 
+    border-color: #DB4444;
+    transform: scale(1.1);
+}
+
+/* --- BANNER NAVIGATION ARROWS (Original, but note they are not used in the HeroBanner component) --- */
+.bannerArrows {
+    /* If you decide to re-add these, they control the carousel navigation */
+    position: absolute;
+    bottom: 20px; 
+    right: 120px; 
+    display: flex;
+    gap: 10px;
+}
+
+.arrow {
+    background-color: rgba(255, 255, 255, 0.3);
+    color: #fff;
+    border-radius: 50%;
+    width: 32px;
+    height: 32px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+}

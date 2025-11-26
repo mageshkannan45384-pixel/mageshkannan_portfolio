@@ -1,0 +1,68 @@
+/* src/components/LoginForm/LoginForm.module.css */
+.loginFormWrapper {
+    flex: 1; /* Takes up the other half of the main split */
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 0 80px; /* Internal padding */
+    max-width: 500px; /* Max width for readability */
+    margin: auto; /* Center in the container */
+}
+
+.title {
+    font-size: 36px;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+.subtitle {
+    font-size: 16px;
+    margin-bottom: 40px;
+}
+
+.form {
+    display: flex;
+    flex-direction: column;
+    gap: 30px; /* Space between inputs */
+}
+
+.inputField {
+    border: none;
+    border-bottom: 1px solid #909090; /* Grey line */
+    padding: 10px 0;
+    font-size: 16px;
+    outline: none; /* Remove focus outline */
+}
+
+.inputField::placeholder {
+    color: #909090;
+}
+
+.formActions {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 20px;
+}
+
+.loginButton {
+    background-color: #db4444; /* The primary red button color */
+    color: #fff;
+    border: none;
+    padding: 12px 48px;
+    border-radius: 4px;
+    font-size: 16px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.loginButton:hover {
+    background-color: #e07c7c;
+}
+
+.forgotPasswordLink {
+    color: #db4444; /* Match the red color */
+    font-weight: 500;
+    font-size: 14px;
+}

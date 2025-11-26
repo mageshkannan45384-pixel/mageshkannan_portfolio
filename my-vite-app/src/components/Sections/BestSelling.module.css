@@ -1,0 +1,20 @@
+/* src/components/Sections/BestSelling.module.css */
+.section {
+    padding: 40px 0;
+}
+
+.productCarousel {
+    padding: 0 80px;
+    display: flex;
+    /* Uses the same horizontal scrolling and layout as FlashSales */
+    overflow-x: scroll; 
+    gap: 30px;
+    
+    /* Hide scrollbar for clean design */
+    scrollbar-width: none; 
+    -ms-overflow-style: none;
+}
+
+.productCarousel::-webkit-scrollbar {
+    display: none;
+}
