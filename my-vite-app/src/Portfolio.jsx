@@ -181,7 +181,7 @@ const Portfolio = () => {
               <div className="stat-label">Client Websites</div>
             </div>
             <div className="stat">
-              <div className="stat-number">500K+</div>
+              <div className="stat-number">100K+</div>
               <div className="stat-label">Users Served</div>
             </div>
           </div>
